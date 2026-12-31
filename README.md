@@ -198,3 +198,7 @@ Linux / macOS：
 - 66 条独立断言覆盖名称校验、解析器回退、JSON 读写、覆盖顺序、删除持久化、损坏数据备份与非法数值拒绝。
 
 逐版本的日志验证标记、失败案例与 API 差异见 [COMPATIBILITY.md](COMPATIBILITY.md)。
+
+## 下载
+
+参见[release](https://github.com/zzyyyyzyp/coordvar-mod/releases/tag/v1.1.0)。
