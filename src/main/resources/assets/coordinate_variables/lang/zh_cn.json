@@ -1,0 +1,14 @@
+{
+  "commands.coordinate_variables.help": "坐标变量\n/coordvar set <名称> <x> <y> <z> — 创建或修改变量\n/coordvar remove <名称> — 删除变量\n/coordvar get <名称> — 查看变量\n/coordvar list — 列出全部变量\n凡是要求输入坐标的地方，都可以用 $名称 或直接写名称代替：/tp @s $home 或 /tp @s home\n名称规则：1-64 个字符，可用 A-Z a-z 0-9 _ . -；以数字开头时请写 $名称",
+  "commands.coordinate_variables.created": "已创建坐标变量 %s = %s",
+  "commands.coordinate_variables.updated": "已修改坐标变量 %s = %s",
+  "commands.coordinate_variables.removed": "已删除坐标变量 %s（原值 %s）",
+  "commands.coordinate_variables.get": "%s = %s",
+  "commands.coordinate_variables.list.header": "坐标变量（%s 个）：",
+  "commands.coordinate_variables.list.entry": "%s = %s",
+  "commands.coordinate_variables.list.empty": "当前存档还没有坐标变量。",
+  "commands.coordinate_variables.error.unknown": "未知的坐标变量：%s",
+  "commands.coordinate_variables.error.invalid_name": "无效的坐标变量名称：%s。请使用 1-64 个 A-Z a-z 0-9 _ . - 字符，且首字符不能是 . 或 -",
+  "commands.coordinate_variables.error.non_finite": "坐标必须是有限数值",
+  "commands.coordinate_variables.error.io": "无法访问坐标变量文件：%s"
+}

@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "coordinate_variables",
+  "version": "${version}",
+  "name": "Coordinate Variables",
+  "description": "Named, persistent 3D coordinate values that can be used anywhere a Minecraft command expects a coordinate.",
+  "authors": [
+    "Coordinate Variables contributors"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "environment": "*",
+  "mixins": [
+    {
+      "config": "coordinate_variables.mixins.json"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=0.18.6",
+    "minecraft": ">=26.1 <26.5",
+    "java": ">=25"
+  }
+}

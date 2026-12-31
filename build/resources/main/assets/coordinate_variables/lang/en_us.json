@@ -1,0 +1,14 @@
+{
+  "commands.coordinate_variables.help": "Coordinate Variables\n/coordvar set <name> <x> <y> <z> — create or update a variable\n/coordvar remove <name> — delete a variable\n/coordvar get <name> — show a variable\n/coordvar list — list all variables\nUse a variable anywhere a coordinate is expected: /tp @s $home or /tp @s home\nNames: 1-64 characters from A-Z a-z 0-9 _ . -; use $name if the name starts with a digit",
+  "commands.coordinate_variables.created": "Created coordinate variable %s = %s",
+  "commands.coordinate_variables.updated": "Updated coordinate variable %s = %s",
+  "commands.coordinate_variables.removed": "Removed coordinate variable %s (was %s)",
+  "commands.coordinate_variables.get": "%s = %s",
+  "commands.coordinate_variables.list.header": "Coordinate variables (%s):",
+  "commands.coordinate_variables.list.entry": "%s = %s",
+  "commands.coordinate_variables.list.empty": "No coordinate variables are defined in this world.",
+  "commands.coordinate_variables.error.unknown": "Unknown coordinate variable: %s",
+  "commands.coordinate_variables.error.invalid_name": "Invalid coordinate variable name: %s. Use 1-64 characters from A-Z a-z 0-9 _ . -; the first character cannot be . or -",
+  "commands.coordinate_variables.error.non_finite": "Coordinates must be finite numbers",
+  "commands.coordinate_variables.error.io": "Could not access the coordinate variable file: %s"
+}

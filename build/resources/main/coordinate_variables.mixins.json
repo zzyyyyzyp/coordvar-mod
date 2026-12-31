@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "package": "com.example.coordinatevariables.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "mixins": [
+    "CoordinateArgumentMixin",
+    "VanillaCommandsMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
