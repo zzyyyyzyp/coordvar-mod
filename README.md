@@ -1,4 +1,4 @@
-# Coordinate Variables（坐标变量）
+# Coordinate Variables（坐标变量）（100% AI）
 
 面向 **Minecraft Java Edition 26.x + Fabric Loader** 的轻量模组：把一组三维坐标保存为有名字的“变量”，然后在任何要求输入坐标的原版指令位置用变量名代替具体坐标。
 
